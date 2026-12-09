@@ -8,4 +8,5 @@
     - int / int ได้ int (ปัดเศษลง)
     - float / int ได้ float
     - double / int ได้ double
+    - format specifiers
     - Escape Sequence

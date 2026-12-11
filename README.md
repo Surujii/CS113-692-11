@@ -10,3 +10,13 @@
     - double / int ได้ double
     - format specifiers
     - Escape Sequence
+
+## WEEK 2
+    - buffer
+    - fgets()
+    - การกำหนดช่องใน array ควรเผื่อไว้ 2 ช่อง ให้ escape character
+    - getchar
+    - ภาษา C ไม่มี Boolean (ใช้ 0, 1 แทน)
+    - while loop แบบรู้จำนวนรอบ
+    - for loop
+    - while loop แบบไม่รุ้จำนวนรอบ

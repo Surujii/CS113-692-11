@@ -6,6 +6,20 @@ int main(){
     int stamp = atoi(input);
     fgets(input, 20, stdin);
     int price = atoi(input);
-    printf("%d", stamp);
-    printf("%d", price);
+    
+    int discount;
+    if (stamp >= 9)
+        discount = 40;
+        
+    else if (stamp >= 6)
+        discount = 30;
+    else if (stamp >= 3)
+        discount = 20;
+    else if (stamp >= 2)
+        discount = 15;
+    else if (stamp == 1)
+        discount = 10;
+
+    float total = ;
+    printf("Total amount due is %f")
 }

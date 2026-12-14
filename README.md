@@ -19,4 +19,4 @@
     - ภาษา C ไม่มี Boolean (ใช้ 0, 1 แทน)
     - while loop แบบรู้จำนวนรอบ
     - for loop
-    - while loop แบบไม่รุ้จำนวนรอบ
+    - while loop แบบไม่รู้จำนวนรอบ
